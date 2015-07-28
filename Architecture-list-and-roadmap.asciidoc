@@ -1,0 +1,16 @@
+So far these are the architectures the docs have been successfully compiled for:
+
+Raspberry Pi (armhf)
+
+These are the planned ports:
+
+BeagleBoard/BeagleBone (armel)
+x86-64 (amd64)
+IA-32 (i386)
+IBM z/Architecture (unknown-architecture)
+SPARC (sparc32)
+SPARC (sparc64)
+Intel Atom (R) (i386)
+Raspberry Pi 2 (armel)
+
+Windows, however, will never have a release in my point of view, as I am not a fan of Non-free software.
