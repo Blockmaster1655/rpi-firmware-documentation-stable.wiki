@@ -1,0 +1,7 @@
+If you have the source code, navigate to either Part1 or Part2 in your source, it should have both a executable and source code. The name of the executable being a.out. 
+
+If you would like to run the docs, run ./a.out and it should display the docs.
+
+
+So far, the docs have only been compiled for Raspberry Pi, which is, in the architectures list on the wiki,
+armhf, which, the hf stands for Hard Float, or, in computer scientist terms, big-endian.
